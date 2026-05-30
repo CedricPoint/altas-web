@@ -1,0 +1,88 @@
+# ─── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+.installed.cfg
+MANIFEST
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ─── Node / Frontend (sources futures) ──────────────────
+node_modules/
+.pnp.*
+.yarn/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+.turbo/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Secrets & configuration locale ─────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets.json
+credentials.json
+
+# ─── Bases GeoIP (licence MaxMind, ne pas committer) ────
+backend/data/GeoLite2-*.mmdb
+backend/data/GeoIP2-*.mmdb
+*.mmdb
+
+# ─── Cache runtime du backend ───────────────────────────
+backend/data/lookup_cache.json
+
+# ─── Logs ───────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ─── IDE / OS ───────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Tests & coverage ───────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+*.cover
+
+# ─── Divers ─────────────────────────────────────────────
+*.bak
+*.tmp
+.cursor/

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atlas.informaclique.fr/sitemap.xml

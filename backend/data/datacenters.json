@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Telehouse Paris Voltaire",
+    "ip": "198.18.0.10",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "type": "Datacenter",
+    "provider": "Telehouse",
+    "country": "France",
+    "city": "Paris",
+    "asn": "AS64501"
+  },
+  {
+    "name": "Equinix NY5",
+    "ip": "198.18.0.11",
+    "lat": 40.7891,
+    "lng": -74.0565,
+    "type": "Datacenter",
+    "provider": "Equinix",
+    "country": "USA",
+    "city": "Secaucus",
+    "asn": "AS64502"
+  },
+  {
+    "name": "NTT Tokyo Otemachi",
+    "ip": "198.18.0.12",
+    "lat": 35.6895,
+    "lng": 139.6917,
+    "type": "Datacenter",
+    "provider": "NTT",
+    "country": "Japan",
+    "city": "Tokyo",
+    "asn": "AS64503"
+  },
+  {
+    "name": "Interxion Madrid",
+    "ip": "198.18.0.13",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "type": "Datacenter",
+    "provider": "Digital Realty",
+    "country": "Spain",
+    "city": "Madrid",
+    "asn": "AS64504"
+  },
+  {
+    "name": "Africa Data Centres CPT1",
+    "ip": "198.18.0.14",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "type": "Datacenter",
+    "provider": "ADC",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "asn": "AS64505"
+  },
+  {
+    "name": "Mega-i Hong Kong",
+    "ip": "198.18.0.15",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "type": "Datacenter",
+    "provider": "NTT",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "asn": "AS64506"
+  },
+  {
+    "name": "Global Switch Sydney",
+    "ip": "198.18.0.16",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "type": "Datacenter",
+    "provider": "Global Switch",
+    "country": "Australia",
+    "city": "Sydney",
+    "asn": "AS64507"
+  },
+  {
+    "name": "Keppel DC Singapore",
+    "ip": "198.18.0.17",
+    "lat": 1.2903,
+    "lng": 103.8519,
+    "type": "Datacenter",
+    "provider": "Keppel",
+    "country": "Singapore",
+    "city": "Singapore",
+    "asn": "AS64508"
+  },
+  {
+    "name": "CyrusOne Chicago",
+    "ip": "198.18.0.18",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "type": "Datacenter",
+    "provider": "CyrusOne",
+    "country": "USA",
+    "city": "Chicago",
+    "asn": "AS64509"
+  },
+  {
+    "name": "Scala Data Center SP3",
+    "ip": "198.18.0.19",
+    "lat": -23.5558,
+    "lng": -46.6396,
+    "type": "Datacenter",
+    "provider": "Scala",
+    "country": "Brazil",
+    "city": "Sao Paulo",
+    "asn": "AS64510"
+  }
+]

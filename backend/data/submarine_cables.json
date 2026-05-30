@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Dunant",
+    "provider": "Google",
+    "capacity_tbps": 250,
+    "points": [
+      {"name": "Virginia Beach", "lat": 36.8529, "lng": -75.9780},
+      {"name": "Saint-Hilaire-de-Riez", "lat": 46.7206, "lng": -1.9427}
+    ]
+  },
+  {
+    "name": "Marea",
+    "provider": "Meta/Microsoft",
+    "capacity_tbps": 200,
+    "points": [
+      {"name": "Virginia", "lat": 36.8508, "lng": -76.2859},
+      {"name": "Bilbao", "lat": 43.2630, "lng": -2.9350}
+    ]
+  },
+  {
+    "name": "SEA-ME-WE 5",
+    "provider": "Consortium",
+    "capacity_tbps": 24,
+    "points": [
+      {"name": "Marseille", "lat": 43.2965, "lng": 5.3698},
+      {"name": "Singapore", "lat": 1.3521, "lng": 103.8198}
+    ]
+  },
+  {
+    "name": "JUPITER",
+    "provider": "Consortium",
+    "capacity_tbps": 60,
+    "points": [
+      {"name": "Los Angeles", "lat": 34.0522, "lng": -118.2437},
+      {"name": "Chiba", "lat": 35.6073, "lng": 140.1063}
+    ]
+  }
+]
